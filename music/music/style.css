@@ -1,0 +1,121 @@
+.st{
+    background-image: url("https://fastly.picsum.photos/id/25/5000/3333.jpg?hmac=yCz9LeSs-i72Ru0YvvpsoECnCTxZjzGde805gWrAHkM");
+    background-size: cover;
+    height: 100vh;
+    background-color: transparent;
+
+backdrop-filter: blur(5px); 
+    
+
+
+}
+.dy{
+    background-color: transparent;
+    
+}
+.sy{
+    width: 80px;
+    height: 70px;
+    border-radius: 20%;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+    margin-right: 7px;
+}
+.sth{
+    height:auto;
+    width: auto;
+    
+}
+.syt{
+    width: 120px;
+    height: 120px;
+    border-radius: 20%;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+    margin-right: 7px;
+}
+.dy{
+    padding: 20px;
+    padding-top:10px;
+}
+.popup{
+    position: absolute;
+    top: 0;
+    background-color: white;
+    padding: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;    
+    width: 100%;
+    height: 100%;
+
+}
+.popup-content{
+    position: relative;
+    width: 500px;
+    height:250px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.close{
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    height: 20px;
+    width: 20px;
+    background-color: #ccc;
+    cursor: pointer;
+    
+}
+.contact-section {
+  background: linear-gradient(135deg, #0c0c0c, #1d1d1d);
+  padding: 40px 0;
+}
+
+.contact-box {
+  border: 2px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(6px);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contact-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.contact-content {
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact-icon {
+  width: 120px;
+  filter: drop-shadow(0 0 8px #00eaff);
+}
+
+.contact-title {
+  font-size: 26px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color:#0c0c0c;
+}
+
+.contact-detail,
+.contact-address {
+  font-size: 18px;
+  color:black;
+}
+
+.contact-detail:hover,
+.contact-address:hover {
+  color:black;
+  transition: 0.3s;
+}
+
+.contact-section {
+  background: linear-gradient(135deg, #f6d5f7, #fbe9d7, #d6f7f6, #d7e6fb, #f6d5f7,  #fbe9d7,    #d6f7f6, #d7e6fb);
+  padding: 40px 0;
+}
+.fd{
+    background:linear-gradient(165deg, #f6d5f7, #f8ba7b, #94f3f0, #97b9e7, #d497d6,#f8b571,#18d8d2, #1770ee);
+}
